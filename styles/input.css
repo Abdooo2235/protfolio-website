@@ -1,0 +1,14 @@
+:root {
+  --color-primary: #C778DD;
+  --color-gray: #ABB2BF;
+  --color-background: #282C33;
+  --color-white: #FFFFFF;
+}
+
+body {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Fira Code", monospace;
+}
